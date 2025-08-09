@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>LapeeSite-Store</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<style>
+  /* Your existing CSS remains unchanged */
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #1a1a1a, #2b2b2b, #3c3c3c);
+    color: #ffffff;
+  }
+  header {
+    background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+    padding: 20px;
+    text-align: center;
+  }
+  nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    padding: 0;
+  }
+  nav ul li {
+    margin: 0 15px;
+  }
+  nav ul li a {
+    color: white;
+    text-decoration: none;
+  }
+  nav ul li a.active, nav ul li a:hover {
+    text-decoration: underline;
+  }
+  .hero {
+    background: gray;
+    color: white;
+    padding: 50px 20px;
+    text-align: center;
+  }
+  .products {
+    padding: 10px;
+    text-align: center;
+  }
+  .product-grid {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+  .product-card {
+    background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+    padding: 20px;
+    width: 200px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.2);
+    border-radius: 10px;
+  }
+  .product-card img {
+    width: 100%;
+    height: auto;
+  }
+  .button:hover {
+    background:linear-gradient(to right, #0f2027, #203a43, #2c5364);
+    color: #ffffff;
+  }
+</style>
+<body>
+  <header>
+    <h1>𝖦ɑꪱᜒƙ⍵ɑᑯ,ડ 𝖤ᥣ౿ɕ𝗍𝗋𝗈𐓣ꪱᜒɕડ</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html" class="active">𝐻𝒪𝑀𝐸</a></li>
+        <li><a href="demoservices.html">𝒮𝐸𝑅𝒱𝐼𝒞𝐸𝒮</a></li>
+        <li><a href="denocontact.html">𝒞𝒪𝒩𝒯𝒜𝒞𝒯</a></li>
+      </ul>
+    </nav>
+  </header>     
+
+  <section class="products">
+    <h1>Popular Laptop's</h1>
+    <br>
+    <div class="product-grid">
+      <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1580894908361-96719503323b?auto=format&fit=crop&w=500&q=80" alt="Macbook">
+        <h4>Macbook</h4>
+        <button class="button"><a href="mac_info.html">Info</a></button>
+      </div>
+      <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1611186871348-bec078f95b39?auto=format&fit=crop&w=500&q=80" alt="HP Laptop">
+        <h4>Hp</h4>
+        <button class="button"><a href="hp_info.html">Info</a></button>
+      </div>
+      <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1587202372775-98973d1a2cce?auto=format&fit=crop&w=500&q=80" alt="Asus Laptop">
+        <h4>Asus</h4>
+        <button class="button"><a href="asus_info.html">Info</a></button>
+      </div>
+      <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1629904853893-c2b3aa4b8b93?auto=format&fit=crop&w=500&q=80" alt="Lenovo Laptop">
+        <h4>Lenovo</h4>
+        <button class="button"><a href="lanovo_info.html">Info</a></button>
+      </div>
+      <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1587202545699-65c53f72ec30?auto=format&fit=crop&w=500&q=80" alt="Acer Laptop">
+        <h4>Acer</h4>
+        <button class="button"><a href="aces_info.html">Info</a></button>
+      </div>
+    </div>
+  </section>
+
+  <section class="products">
+    <h1>Popular Phone's</h1>
+    <br><br>
+    <div class="product-grid">
+      <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1692915583247-bd973ae4e983?auto=format&fit=crop&w=500&q=80" alt="iPhone 16 Pro">
+        <h4>Iphone 16 pro</h4>
+        <button class="button"><a href="iphone_info.html">Info</a></button>
+      </div>
+      <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1611154664758-7fb13b60a3fb?auto=format&fit=crop&w=500&q=80" alt="Samsung S25">
+        <h4>Samsung S25 Ultra</h4>
+        <button class="button"><a href="s24_info.html">Info</a></button>
+      </div>
+      <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1675061032802-d10b8f7e98b0?auto=format&fit=crop&w=500&q=80" alt="OnePlus">
+        <h4>Oneplus</h4>
+        <button class="button"><a href="one_info.html">Info</a></button>
+      </div>
+      <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1621091210074-7d19306d4a26?auto=format&fit=crop&w=500&q=80" alt="Pixel">
+        <h4>Google Pixel</h4>
+        <button class="button"><a href="pixel_info.html">Info</a></button>
+      </div>
+      <div class="product-card">
+        <img src="https://fdn2.gsmarena.com/vv/pics/nubia/nubia-redmagic-9-pro-1.jpg" alt="Red Magic">
+        <h4>Red Magic</h4>
+        <button class="button"><a href="red_info.html">Info</a></button>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
